@@ -1,2 +1,7 @@
-# RDP-Kanda-46eac46c
-Kanda RDP (GitHub Actions + bore.pub tunnel)
+# RDP Machine
+
+Thông tin kết nối (tự tạo bởi Kandagawa Bot — tunnel bore.pub):
+
+- **Endpoint (bore.pub) #1**: `frp.freefrp.net:15613`
+- **User**: `Kandagawa`
+- **Pass**: `Kandagw@12345`
